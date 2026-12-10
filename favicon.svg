@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#351C54" />
+      <stop offset="100%" stop-color="#27153D" />
+    </linearGradient>
+    <linearGradient id="sparkleGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFE8ED" />
+      <stop offset="100%" stop-color="#F6B6B7" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#bgGrad)" />
+  <path d="M32 10C34.4 23.6 40.4 29.6 54 32C40.4 34.4 34.4 40.4 32 54C29.6 40.4 23.6 34.4 10 32C23.6 29.6 29.6 23.6 32 10Z" fill="url(#sparkleGrad)" />
+</svg>
