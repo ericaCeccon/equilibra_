@@ -241,20 +241,6 @@
             </div>
           </div>
 
-          <!-- Frase Motivacional do Dia (muda automaticamente a cada dia) -->
-          <article class="daily-quote-card" aria-label="Frase motivacional do dia">
-            <div class="daily-quote-icon" aria-hidden="true">✦</div>
-            <div class="daily-quote-content">
-              <div class="daily-quote-meta">
-                <span class="daily-quote-badge">Frase do dia</span>
-                <span class="daily-quote-author" id="dailyQuoteAuthor">— Equilibra</span>
-              </div>
-              <blockquote class="daily-quote-text" id="dailyQuoteText">
-                “Pequenos passos feitos com constância constroem grandes conquistas — e descansar também faz parte do caminho.”
-              </blockquote>
-            </div>
-          </article>
-
           <div class="dashboard-grid">
             <!-- Coluna Principal Esquerda -->
             <div class="dashboard-col-main">
@@ -612,86 +598,93 @@
         </section>
 
         <!-- ===============================================================
-             ABA 5: PERFIL E PREFERÊNCIAS (LAYOUT MINIMALISTA)
+             ABA 5: PERFIL E PREFERÊNCIAS (LAYOUT EM DUAS COLUNAS)
              =============================================================== -->
         <section id="tab-perfil" class="tab-view">
           <div class="profile-minimal-shell">
             <div class="profile-minimal-top">
-              <h2 class="view-title">Perfil</h2>
+              <div>
+                <h2 class="view-title">Perfil</h2>
+                <p class="view-subtitle">Gerencie seus dados, ritmo de estudo, lembretes e cores do tema.</p>
+              </div>
             </div>
 
-            <!-- Cabeçalho Minimalista de Identidade -->
-            <div class="profile-identity-card">
-              <div class="profile-identity-main">
-                <div class="profile-avatar-uploader">
-                  <div
-                    class="profile-avatar-xl"
-                    id="profileAvatarXL"
-                    role="button"
-                    tabindex="0"
-                    onclick="triggerProfilePhotoUpload()"
-                    title="Alterar foto de perfil"
-                    aria-label="Alterar foto de perfil"
-                  >E</div>
-                  <button
-                    type="button"
-                    class="avatar-edit-btn"
-                    onclick="triggerProfilePhotoUpload()"
-                    title="Trocar foto de perfil"
-                    aria-label="Trocar foto de perfil"
-                  >
-                    <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-                      <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z" />
-                      <circle cx="12" cy="13" r="4" />
-                    </svg>
-                  </button>
-                  <input
-                    type="file"
-                    id="profilePhotoInput"
-                    accept="image/*"
-                    hidden
-                    onchange="handleProfilePhotoUpload(event)"
-                  />
-                </div>
-
-                <div class="profile-identity-info">
-                  <h3 id="profileDisplayName">Erica</h3>
-                  <p class="profile-course-text" id="profileDisplayCourse">Escolinha de TI - BNE</p>
-                  <div class="profile-account-inline">
-                    <span class="account-status-dot" id="accountStatusDot"></span>
-                    <span id="profileAccountStateEmail">Modo local</span>
-                    <button type="button" class="btn-photo-remove-inline" id="btnRemovePhoto" onclick="removeProfilePhoto()" hidden>
-                      • Remover foto
+            <!-- Linha Superior: Identidade (Esquerda) + Resumo Semanal (Direita) -->
+            <div class="profile-top-grid">
+              <!-- Cabeçalho Minimalista de Identidade -->
+              <div class="profile-identity-card">
+                <div class="profile-identity-main">
+                  <div class="profile-avatar-uploader">
+                    <div
+                      class="profile-avatar-xl"
+                      id="profileAvatarXL"
+                      role="button"
+                      tabindex="0"
+                      onclick="triggerProfilePhotoUpload()"
+                      title="Alterar foto de perfil"
+                      aria-label="Alterar foto de perfil"
+                    >E</div>
+                    <button
+                      type="button"
+                      class="avatar-edit-btn"
+                      onclick="triggerProfilePhotoUpload()"
+                      title="Trocar foto de perfil"
+                      aria-label="Trocar foto de perfil"
+                    >
+                      <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z" />
+                        <circle cx="12" cy="13" r="4" />
+                      </svg>
                     </button>
+                    <input
+                      type="file"
+                      id="profilePhotoInput"
+                      accept="image/*"
+                      hidden
+                      onchange="handleProfilePhotoUpload(event)"
+                    />
+                  </div>
+
+                  <div class="profile-identity-info">
+                    <h3 id="profileDisplayName">Erica</h3>
+                    <p class="profile-course-text" id="profileDisplayCourse">Escolinha de TI - BNE</p>
+                    <div class="profile-account-inline">
+                      <span class="account-status-dot" id="accountStatusDot"></span>
+                      <span id="profileAccountStateEmail">Modo local</span>
+                      <button type="button" class="btn-photo-remove-inline" id="btnRemovePhoto" onclick="removeProfilePhoto()" hidden>
+                        • Remover foto
+                      </button>
+                    </div>
                   </div>
                 </div>
+
+                <div class="profile-identity-actions" id="profileAuthActions">
+                  <button type="button" class="btn-outline-reset" onclick="openAuthModal('login')">Entrar</button>
+                  <button type="button" class="btn-primary-amethyst" onclick="openAuthModal('register')">Criar conta</button>
+                </div>
               </div>
 
-              <div class="profile-identity-actions" id="profileAuthActions">
-                <button type="button" class="btn-outline-reset" onclick="openAuthModal('login')">Entrar</button>
-                <button type="button" class="btn-primary-amethyst" onclick="openAuthModal('register')">Criar conta</button>
+              <!-- Resumo Discreto em Linha -->
+              <div class="profile-minimal-stats" aria-label="Resumo semanal">
+                <div class="profile-mini-stat">
+                  <strong id="profileStatPercent">68%</strong>
+                  <span>Progresso semanal</span>
+                </div>
+                <div class="profile-mini-stat">
+                  <strong id="profileStatCompleted">6/9</strong>
+                  <span>Concluídas</span>
+                </div>
+                <div class="profile-mini-stat">
+                  <strong id="profileStatHours">6h</strong>
+                  <span>Limite diário</span>
+                </div>
               </div>
             </div>
 
-            <!-- Resumo Discreto em Linha -->
-            <div class="profile-minimal-stats" aria-label="Resumo semanal">
-              <div class="profile-mini-stat">
-                <strong id="profileStatPercent">68%</strong>
-                <span>Progresso semanal</span>
-              </div>
-              <div class="profile-mini-stat">
-                <strong id="profileStatCompleted">6/9</strong>
-                <span>Concluídas</span>
-              </div>
-              <div class="profile-mini-stat">
-                <strong id="profileStatHours">6h</strong>
-                <span>Limite diário</span>
-              </div>
-            </div>
-
-            <!-- Formulário Unificado Minimalista -->
-            <article class="profile-minimal-card">
-              <form id="profileForm" class="profile-form" onsubmit="saveProfilePreferences(event)">
+            <!-- Conteúdo Principal em 2 Colunas: Preferências (Esquerda) + Aparência e Temas (Direita) -->
+            <form id="profileForm" class="profile-form profile-content-grid" onsubmit="saveProfilePreferences(event)">
+              <!-- Coluna Esquerda: Dados Pessoais, Ritmo e Lembretes -->
+              <article class="profile-minimal-card profile-col-left">
                 <div class="profile-group">
                   <span class="profile-group-label">Dados pessoais</span>
                   <div class="form-row-2col">
@@ -737,35 +730,6 @@
                 </div>
 
                 <div class="profile-group">
-                  <span class="profile-group-label">Aparência e Tema</span>
-                  <div class="appearance-mode-row" role="group" aria-label="Modo de exibição">
-                    <button type="button" class="mode-choice-btn active" data-mode-choice="light" onclick="setColorMode('light')">
-                      <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                        <circle cx="12" cy="12" r="4" />
-                        <line x1="12" y1="2" x2="12" y2="4" />
-                        <line x1="12" y1="20" x2="12" y2="22" />
-                        <line x1="4.93" y1="4.93" x2="6.34" y2="6.34" />
-                        <line x1="17.66" y1="17.66" x2="19.07" y2="19.07" />
-                        <line x1="2" y1="12" x2="4" y2="12" />
-                        <line x1="20" y1="12" x2="22" y2="12" />
-                        <line x1="4.93" y1="19.07" x2="6.34" y2="17.66" />
-                        <line x1="17.66" y1="6.34" x2="19.07" y2="4.93" />
-                      </svg>
-                      <span>Modo Claro</span>
-                    </button>
-                    <button type="button" class="mode-choice-btn" data-mode-choice="dark" onclick="setColorMode('dark')">
-                      <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
-                      </svg>
-                      <span>Modo Escuro</span>
-                    </button>
-                  </div>
-                  <div class="theme-palette-grid" id="profileThemeGrid" role="radiogroup" aria-label="Escolher paleta de cores">
-                    <!-- Preenchido via JavaScript -->
-                  </div>
-                </div>
-
-                <div class="profile-group">
                   <span class="profile-group-label">Lembretes</span>
                   <div class="profile-toggles-list">
                     <label class="toggle-item">
@@ -792,8 +756,47 @@
                   <button type="button" class="btn-ghost-subtle" onclick="resetDemoData()">Restaurar padrão</button>
                   <button type="submit" class="btn-primary-amethyst">Salvar alterações</button>
                 </div>
-              </form>
-            </article>
+              </article>
+
+              <!-- Coluna Direita: Aparência, Modo Claro/Escuro e Paleta de Temas -->
+              <article class="profile-minimal-card profile-col-right">
+                <div class="profile-group profile-appearance-group">
+                  <div class="profile-group-head">
+                    <span class="profile-group-label">Aparência e Tema</span>
+                    <button type="button" class="btn-ghost-subtle btn-reset-theme-inline" onclick="resetAppearanceDefaults()">
+                      Restaurar tema
+                    </button>
+                  </div>
+
+                  <div class="appearance-mode-row" role="group" aria-label="Modo de exibição">
+                    <button type="button" class="mode-choice-btn active" data-mode-choice="light" onclick="setColorMode('light')">
+                      <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <circle cx="12" cy="12" r="4" />
+                        <line x1="12" y1="2" x2="12" y2="4" />
+                        <line x1="12" y1="20" x2="12" y2="22" />
+                        <line x1="4.93" y1="4.93" x2="6.34" y2="6.34" />
+                        <line x1="17.66" y1="17.66" x2="19.07" y2="19.07" />
+                        <line x1="2" y1="12" x2="4" y2="12" />
+                        <line x1="20" y1="12" x2="22" y2="12" />
+                        <line x1="4.93" y1="19.07" x2="6.34" y2="17.66" />
+                        <line x1="17.66" y1="6.34" x2="19.07" y2="4.93" />
+                      </svg>
+                      <span>Modo Claro</span>
+                    </button>
+                    <button type="button" class="mode-choice-btn" data-mode-choice="dark" onclick="setColorMode('dark')">
+                      <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+                      </svg>
+                      <span>Modo Escuro</span>
+                    </button>
+                  </div>
+
+                  <div class="theme-palette-grid profile-theme-grid" id="profileThemeGrid" role="radiogroup" aria-label="Escolher paleta de cores">
+                    <!-- Preenchido via JavaScript -->
+                  </div>
+                </div>
+              </article>
+            </form>
           </div>
         </section>
       </div>

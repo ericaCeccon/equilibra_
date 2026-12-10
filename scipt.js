@@ -57,6 +57,62 @@ const THEME_PRESETS = [
     swatches: ['#1C212B', '#4A6FA5', '#8BC2B4'],
     metaLight: '#1C212B',
     metaDark: '#11151C'
+  },
+  {
+    id: 'rose',
+    name: 'Rosa Quartzo',
+    desc: 'Delicado e luminoso',
+    swatches: ['#4A1931', '#D85A82', '#F8BBD0'],
+    metaLight: '#4A1931',
+    metaDark: '#280E1B'
+  },
+  {
+    id: 'lavender',
+    name: 'Lavanda',
+    desc: 'Suave e criativo',
+    swatches: ['#2C225A', '#7364DB', '#C8BDF7'],
+    metaLight: '#2C225A',
+    metaDark: '#181236'
+  },
+  {
+    id: 'teal',
+    name: 'Turquesa',
+    desc: 'Refrescante e claro',
+    swatches: ['#0E3338', '#148A8F', '#8ADCD8'],
+    metaLight: '#0E3338',
+    metaDark: '#081F22'
+  },
+  {
+    id: 'matcha',
+    name: 'Matcha',
+    desc: 'Fresco e orgânico',
+    swatches: ['#243018', '#5E8B47', '#B5D49B'],
+    metaLight: '#243018',
+    metaDark: '#141C0D'
+  },
+  {
+    id: 'amber',
+    name: 'Âmbar',
+    desc: 'Solar e inspirador',
+    swatches: ['#3D2514', '#C9822B', '#F3C77E'],
+    metaLight: '#3D2514',
+    metaDark: '#23140B'
+  },
+  {
+    id: 'cherry',
+    name: 'Cereja',
+    desc: 'Intenso e vibrante',
+    swatches: ['#3E111E', '#B83351', '#F299A8'],
+    metaLight: '#3E111E',
+    metaDark: '#230911'
+  },
+  {
+    id: 'espresso',
+    name: 'Café',
+    desc: 'Terroso e aconchegante',
+    swatches: ['#2B1E19', '#8E5B3E', '#D7B59D'],
+    metaLight: '#2B1E19',
+    metaDark: '#19110E'
   }
 ];
 
@@ -260,41 +316,6 @@ const INITIAL_PROFILE = {
   avatarPhoto: ''
 };
 
-// Coleção de frases motivacionais (uma diferente a cada dia do calendário)
-const DAILY_MOTIVATIONAL_QUOTES = [
-  { text: 'Pequenos passos feitos com constância constroem grandes conquistas — e descansar também faz parte do caminho.', author: 'Equilibra' },
-  { text: 'Você não precisa fazer tudo hoje; precisa apenas avançar no que realmente importa agora.', author: 'Ritmo & Foco' },
-  { text: 'A disciplina leve e constante vai muito mais longe do que a pressa que esgota.', author: 'Equilibra' },
-  { text: 'Comece onde você está, use o que você tem e faça o melhor que puder hoje.', author: 'Arthur Ashe' },
-  { text: 'Cuidar da sua mente e fazer pausas não atrasa seus resultados — sustenta o seu brilho.', author: 'Equilibra' },
-  { text: 'O segredo de progredir é simplesmente dar o primeiro passo.', author: 'Mark Twain' },
-  { text: 'Organizar o tempo é uma forma gentil de dizer a si mesmo que seus sonhos têm espaço.', author: 'Equilibra' },
-  { text: 'A persistência realiza o impossível quando caminhamos um dia de cada vez.', author: 'Provérbio Chinês' },
-  { text: 'Feito com calma e presença vale mais do que perfeito e adiado.', author: 'Equilibra' },
-  { text: 'Cada hora de estudo focada hoje é um presente para o seu futuro.', author: 'Equilibra' },
-  { text: 'Não meça seu dia apenas pelo que você riscou da lista, mas também por como você se cuidou.', author: 'Bem-Estar' },
-  { text: 'Grandes realizações não são feitas por impulso, mas por uma soma de pequenas ações reunidas.', author: 'Vincent van Gogh' },
-  { text: 'Respire fundo: clareza mental resolve em minutos o que a ansiedade tenta resolver em horas.', author: 'Equilibra' },
-  { text: 'Acredite no seu ritmo. Comparar seu processo com o de outra pessoa rouba a paz da jornada.', author: 'Equilibra' },
-  { text: 'O sucesso é a soma de pequenos esforços repetidos dia após dia.', author: 'Robert Collier' },
-  { text: 'Reserve tempo para pausar: uma mente descansada aprende mais rápido e cria melhor.', author: 'Equilibra' },
-  { text: 'Você já superou dias difíceis antes; hoje você tem ainda mais força e experiência.', author: 'Equilibra' },
-  { text: 'A qualidade da sua rotina define a tranquilidade das suas conquistas.', author: 'Equilibra' },
-  { text: 'Aprender é a única coisa que a mente nunca se cansa, nunca tem medo e nunca se arrepende.', author: 'Leonardo da Vinci' },
-  { text: 'Priorizar é escolher com carinho onde colocar sua energia hoje.', author: 'Equilibra' },
-  { text: 'Mesmo o progresso silencioso de hoje está te levando mais perto do seu objetivo.', author: 'Equilibra' },
-  { text: 'Coragem não significa não sentir cansaço, mas respeitar seus limites e seguir com constância.', author: 'Equilibra' },
-  { text: 'A melhor maneira de prever o futuro é criá-lo com escolhas conscientes hoje.', author: 'Peter Drucker' },
-  { text: 'Troque a culpa pela organização: cada novo dia é uma chance limpa de recomeçar.', author: 'Equilibra' },
-  { text: 'Foco é dizer sim ao que te aproxima da sua meta e pausa ao que te sobrecarrega.', author: 'Equilibra' },
-  { text: 'Não importa o quão devagar você vá, desde que você não pare.', author: 'Confúcio' },
-  { text: 'Celebre cada tarefa concluída — seu esforço diário merece reconhecimento.', author: 'Equilibra' },
-  { text: 'Equilíbrio não é fazer tudo ao mesmo tempo, mas dar atenção inteira a cada momento.', author: 'Equilibra' },
-  { text: 'A educação é a ferramenta mais poderosa que você pode usar para transformar o seu mundo.', author: 'Nelson Mandela' },
-  { text: 'Hoje é um ótimo dia para aprender algo novo e cuidar de você no processo.', author: 'Equilibra' },
-  { text: 'Seu futuro agradece cada hábito gentil e consistente que você cultiva hoje.', author: 'Equilibra' }
-];
-
 // Estado da Aplicação
 let tasks = [];
 let scheduleByDay = {};
@@ -323,11 +344,6 @@ document.addEventListener('DOMContentLoaded', () => {
   applySidebarState();
   setupModalDismissHandlers();
   renderAll();
-
-  // Atualiza automaticamente a frase do dia caso a página fique aberta após a meia-noite
-  document.addEventListener('visibilitychange', () => {
-    if (!document.hidden) renderDailyQuote();
-  });
 });
 
 function loadStateFromStorage() {
@@ -547,28 +563,7 @@ function applySidebarState() {
   }
 }
 
-function renderDailyQuote() {
-  const quoteEl = document.getElementById('dailyQuoteText');
-  const authorEl = document.getElementById('dailyQuoteAuthor');
-  if (!quoteEl) return;
-
-  const now = new Date();
-  const dayNumber = Math.floor(
-    Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) / 86400000
-  );
-  const index =
-    ((dayNumber % DAILY_MOTIVATIONAL_QUOTES.length) + DAILY_MOTIVATIONAL_QUOTES.length) %
-    DAILY_MOTIVATIONAL_QUOTES.length;
-  const quote = DAILY_MOTIVATIONAL_QUOTES[index];
-
-  quoteEl.textContent = `“${quote.text}”`;
-  if (authorEl) {
-    authorEl.textContent = `— ${quote.author}`;
-  }
-}
-
 function renderAll() {
-  renderDailyQuote();
   renderProfileUI();
   renderAuthUI();
   renderProgressAndOverload();
